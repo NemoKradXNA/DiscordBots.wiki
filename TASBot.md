@@ -1,6 +1,8 @@
 # TASBot
 A bot I have created based on a post in the [Traveller RPG Software Group](https://www.facebook.com/groups/2287372684625609/) on Facebook
 
+For an appendix of all the current commands, please look here.
+
 There are a number command modules for this Bot.
 
 ## HelpCommands
