@@ -112,7 +112,7 @@ Returning an image of that subsector.
 
 #### Alias: ~subsector-map
 
-### ~sector-Booklet
+### ~Sector-Booklet
 #### Parameters <sector>
 This command will use the following travellermap.com API
 
@@ -125,6 +125,25 @@ Returning booklet for that sector.
 ~sector-booklet spin
 ~sector-booklet core
 ~sector-booklet reft
+
+#### Alias: ~sector-booklet
+
+### ~World-Hex
+#### Parameters <sector> <hex> (optional)<verbose>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/hex](https://travellermap.com/data/sector/hex)
+
+It will replace 'sector' and 'hex' in that URL with the <sector> you pass it.
+Returning minimal world data: Sector - Hex, Name, UWP - Zone
+
+If you pass 'true' for <verbose> then you will get all the world data.
+
+
+#### Examples:-
+~world-hex spin 1910
+~world-hex core 2118
+~world-hex reft 0313
 
 #### Alias: ~sector-booklet
 
