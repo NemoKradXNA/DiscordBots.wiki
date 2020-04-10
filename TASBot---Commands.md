@@ -47,7 +47,7 @@ It will replace 'sector' in that URL with the <sector> you pass it. Returning wo
 
 #### Alias: ~sector-worlds
 
-### ~subsector
+### ~Subsector
 #### Parameters <sector> <subsector>
 This command will use the following travellermap.com API
 
@@ -78,6 +78,22 @@ Returning an image of that sector.
 ~sector-map core
 ~sector-map reft
 
-#### Alias: ~subsector
+#### Alias: ~sector-map
+
+### ~Sector-Quad-Map
+#### Parameters <sector> <quadrant>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/quadrant/image](https://travellermap.com/data/sector/quadrant/image)
+
+It will replace 'sector' and 'quadrant' in that URL with the <sector> and <quadrant> you pass it. 
+Returning an image of that sector quadrant.
+
+#### Examples:-
+~sector-quad-map spin
+~sector-quad-map core
+~sector-quad-map reft
+
+#### Alias: ~sector-quad-map
 
 ## RPG Related
