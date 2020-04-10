@@ -165,4 +165,21 @@ If you pass 'true' for <verbose> then you will get all the world data.
 ~world-jump reft 0313 4
 
 #### Alias: ~world-jump
+
+### ~World-Jump-Map
+#### Parameters <sector> <hex> <range>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/hex/jump/range/image](https://travellermap.com/data/sector/hex/jump/range/image)
+
+It will replace 'sector', 'hex' and 'range' in that URL with the <sector>, <hex> and <range> you pass it.
+Returning and image of the hex's in the given <range> of <sector> <hex>
+
+
+#### Examples:-
+~world-jump-map spin 1910 4
+~world-jump-map core 2118 4
+~world-jump-map reft 0313 4
+
+#### Alias: ~world-jump-map, ~wjm
 ## RPG Related
