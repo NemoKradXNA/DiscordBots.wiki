@@ -103,7 +103,7 @@ This command will use the following travellermap.com API
 [https://travellermap.com/data/sector/subsector/image](https://travellermap.com/data/sector/subsector/image)
 
 It will replace 'sector' and 'subsector' in that URL with the <sector> and <subsector> you pass it. 
-Returning an image of that sector quadrant.
+Returning an image of that subsector.
 
 #### Examples:-
 ~subsector-map spin regina
@@ -111,5 +111,22 @@ Returning an image of that sector quadrant.
 ~subsector-quad-map reft usher
 
 #### Alias: ~subsector-map
+
+### ~sector-Booklet
+#### Parameters <sector>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/booklet](https://travellermap.com/data/sector/booklet)
+
+It will replace 'sector' and 'subsector' in that URL with the <sector> you pass it. 
+Returning booklet for that sector.
+
+#### Examples:-
+~sector-booklet spin
+~sector-booklet core
+~sector-booklet reft
+
+#### Alias: ~sector-booklet
+
 
 ## RPG Related
