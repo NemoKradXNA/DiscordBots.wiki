@@ -96,4 +96,20 @@ Returning an image of that sector quadrant.
 
 #### Alias: ~sector-quad-map
 
+### ~Subsector-Map
+#### Parameters <sector> <subsector>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/subsector/image](https://travellermap.com/data/sector/subsector/image)
+
+It will replace 'sector' and 'subsector' in that URL with the <sector> and <subsector> you pass it. 
+Returning an image of that sector quadrant.
+
+#### Examples:-
+~subsector-map spin regina
+~subsector-quad-map core core 
+~subsector-quad-map reft usher
+
+#### Alias: ~subsector-map
+
 ## RPG Related
