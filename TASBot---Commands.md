@@ -233,7 +233,7 @@ This will give you the result of the roll based on a difficulty.
 * VeryDifficult -4
 * Formidable -6
 
-#####&lt+/-DM&gt;
+##### &lt+/-DM&gt;
 You can apply a further DM, but just using + or - then the value, so an extra DM of +2 would simply be +2
 
 #### Examples:-
