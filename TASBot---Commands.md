@@ -18,12 +18,12 @@ This command will list all Traveller Map commands.
 #### Alias: ~travellermap, ~tm, ~map
 
 ### ~Sector
-#### Parameters <sector>
+#### Parameters &lt;sector&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector](https://travellermap.com/data/sector)
 
-It will replace 'sector' in that URL with the <sector> you pass it. Returning the sectors title, coords, known names, a sub sector list, allegiances, and the number of worlds it has.
+It will replace 'sector' in that URL with the &ltsector&gt you pass it. Returning the sectors title, coords, known names, a sub sector list, allegiances, and the number of worlds it has.
 
 #### Examples:-
 ~sector spin
@@ -33,12 +33,12 @@ It will replace 'sector' in that URL with the <sector> you pass it. Returning th
 #### Alias: ~sector
 
 ### ~Sector-Worlds
-#### Parameters <sector>
+#### Parameters &lt;sector&gt
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector](https://travellermap.com/data/sector)
 
-It will replace 'sector' in that URL with the <sector> you pass it. Returning world details for each of the worlds in that sector. The details are world name, hex, UWP, Zone.
+It will replace 'sector' in that URL with the &lt;sector&gt; you pass it. Returning world details for each of the worlds in that sector. The details are world name, hex, UWP, Zone.
 
 #### Examples:-
 ~sector spin
@@ -48,12 +48,12 @@ It will replace 'sector' in that URL with the <sector> you pass it. Returning wo
 #### Alias: ~sector-worlds
 
 ### ~Subsector
-#### Parameters <sector> <subsector>
+#### Parameters &lt;sector&gt; &lt;subsector&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/subsector](https://travellermap.com/data/sector/subsector)
 
-It will replace 'sector' in that URL with the <sector> and 'subsector' with the <subsector> you pass it. 
+It will replace 'sector' in that URL with the &lt;sector&gt; and 'subsector' with the &lt;subsector&gt; you pass it. 
 Returning world details for each of the worlds in that sector. 
 The details are world name, hex, UWP, Remarks, Ix, Ex, Cx, N, B, Z, PGB, W, A, Stellar.
 
@@ -65,12 +65,12 @@ The details are world name, hex, UWP, Remarks, Ix, Ex, Cx, N, B, Z, PGB, W, A, S
 #### Alias: ~subsector
 
 ### ~Sector-Map
-#### Parameters <sector>
+#### Parameters &lt;sector&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/image](https://travellermap.com/data/sector/image)
 
-It will replace 'sector' in that URL with the <sector> you pass it. 
+It will replace 'sector' in that URL with the &lt;sector&gt; you pass it. 
 Returning an image of that sector.
 
 #### Examples:-
@@ -81,12 +81,12 @@ Returning an image of that sector.
 #### Alias: ~sector-map
 
 ### ~Sector-Quad-Map
-#### Parameters <sector> <quadrant>
+#### Parameters &lt;sector&gt; &lt;quadrant&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/quadrant/image](https://travellermap.com/data/sector/quadrant/image)
 
-It will replace 'sector' and 'quadrant' in that URL with the <sector> and <quadrant> you pass it. 
+It will replace 'sector' and 'quadrant' in that URL with the &lt;sector&gt; and &lt;quadrant&gt; you pass it. 
 Returning an image of that sector quadrant.
 
 #### Examples:-
@@ -97,12 +97,12 @@ Returning an image of that sector quadrant.
 #### Alias: ~sector-quad-map
 
 ### ~Subsector-Map
-#### Parameters <sector> <subsector>
+#### Parameters &lt;sector&gt; &lt;subsector&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/subsector/image](https://travellermap.com/data/sector/subsector/image)
 
-It will replace 'sector' and 'subsector' in that URL with the <sector> and <subsector> you pass it. 
+It will replace 'sector' and 'subsector' in that URL with the &lt;sector&gt; and &lt;subsector&gt; you pass it. 
 Returning an image of that subsector.
 
 #### Examples:-
@@ -113,12 +113,12 @@ Returning an image of that subsector.
 #### Alias: ~subsector-map
 
 ### ~Sector-Booklet
-#### Parameters <sector>
+#### Parameters &lt;sector&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/booklet](https://travellermap.com/data/sector/booklet)
 
-It will replace 'sector' and 'subsector' in that URL with the <sector> you pass it. 
+It will replace 'sector' and 'subsector' in that URL with the &lt;sector&gt; you pass it. 
 Returning booklet for that sector.
 
 #### Examples:-
@@ -129,12 +129,12 @@ Returning booklet for that sector.
 #### Alias: ~sector-booklet
 
 ### ~World-Hex
-#### Parameters <sector> <hex> (optional)<verbose>
+#### Parameters &lt;sector&gt; &lt;hex&gt; (optional)<verbose>
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/hex](https://travellermap.com/data/sector/hex)
 
-It will replace 'sector' and 'hex' in that URL with the <sector> and <hex> you pass it.
+It will replace 'sector' and 'hex' in that URL with the &lt;sector&gt; and &lt;hex&gt; you pass it.
 Returning minimal world data: Sector - Hex, Name, UWP - Zone
 
 If you pass 'true' for <verbose> then you will get all the world data.
@@ -148,12 +148,12 @@ If you pass 'true' for <verbose> then you will get all the world data.
 #### Alias: ~world-hex
 
 ### ~World-Jump
-#### Parameters <sector> <hex> <range> (optional)<verbose>
+#### Parameters &lt;sector&gt; &lt;hex&gt; &lt;range&gt; (optional)<verbose>
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/hex/jump/range](https://travellermap.com/data/sector/hex/jump/range)
 
-It will replace 'sector', 'hex' and 'range' in that URL with the <sector>, <hex> and <range> you pass it.
+It will replace 'sector', 'hex' and 'range' in that URL with the &lt;sector&gt;, &lt;hex&gt; and &lt;range&gt; you pass it.
 Returning minimal world data of worlds with the given <range>: Sector - Hex, Name, UWP - Zone
 
 If you pass 'true' for <verbose> then you will get all the world data.
@@ -167,13 +167,13 @@ If you pass 'true' for <verbose> then you will get all the world data.
 #### Alias: ~world-jump
 
 ### ~World-Jump-Map
-#### Parameters <sector> <hex> <range>
+#### Parameters &lt;sector&gt; &lt;hex&gt; &lt;range&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/hex/jump/range/image](https://travellermap.com/data/sector/hex/jump/range/image)
 
-It will replace 'sector', 'hex' and 'range' in that URL with the <sector>, <hex> and <range> you pass it.
-Returning an image of the hex's in the given <range> of <sector> <hex>
+It will replace 'sector', 'hex' and 'range' in that URL with the &lt;sector&gt;, &lt;hex&gt; and &lt;range&gt; you pass it.
+Returning an image of the hex's in the given &lt;range&gt; of &lt;sector&gt; &lt;hex&gt;
 
 
 #### Examples:-
@@ -184,12 +184,12 @@ Returning an image of the hex's in the given <range> of <sector> <hex>
 #### Alias: ~world-jump-map, ~wjm
 
 ### ~World-Sheet
-#### Parameters <sector> <hex>
+#### Parameters &lt;sector&gt; &lt;hex&gt;
 This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/hex/sheet](https://travellermap.com/data/sector/hex/sheet)
 
-It will replace 'sector'and 'hex' in that URL with the <sector> and <hex> you pass it.
+It will replace 'sector'and 'hex' in that URL with the &lt;sector&gt; and &lt;hex&gt; you pass it.
 Returning a sheet for the world.
 
 
@@ -201,3 +201,49 @@ Returning a sheet for the world.
 #### Alias: ~world-sheet 
 
 ## RPG Related
+### ~RPG-Commands
+This command will show you all the available RPG related commands.
+
+#### Examples:-
+~rpg-commands
+
+#### Alias: ~rpg-commands, ~rpg-cmds 
+
+### ~Check
+#### Parameters (optional)boon (optional)bane (optional)&lt;skill&gt; (optional)&lt;characteristic&gt; (optional)V &lt;difficulty&gt; (optional)&lt;+/-DM&gt;
+
+This command will roll 2D6, if you specify any of the optional parameters, then the following will occur.
+
+##### boon
+One of the lowest dice rolled will be ignored.
+##### bane
+One of the highest dice rolled will be ignored.
+##### &lt;skill&gt;
+If you have a character in use (see ~use-character) then the given &lt;skill&gt; will be located on that character sheet and be applied as a DM.
+##### &lt;characteristic&gt;
+If you have a character in use (see ~use-character) then the given &lt;characteristic&gt;'s DM will be applied.
+##### V &lt;difficulty&gt;
+This will give you the result of the roll based on a difficulty.
+###### Difficulties
+* Simple +6
+* Easy +4
+* Routine +2
+* Average +/-0
+* difficult -2
+* VeryDifficult -4
+* Formidable -6
+
+#####&lt+/-DM&gt;
+You can apply a further DM, but just using + or - then the value, so an extra DM of +2 would simply be +2
+
+#### Examples:-
+~check
+~check +2
+~check boon
+~check bane
+~check admin
+~check int
+~check v easy
+~check boon admin int +2 v easy
+
+#### Alias: ~check, ~chk
