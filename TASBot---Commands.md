@@ -173,7 +173,7 @@ This command will use the following travellermap.com API
 [https://travellermap.com/data/sector/hex/jump/range/image](https://travellermap.com/data/sector/hex/jump/range/image)
 
 It will replace 'sector', 'hex' and 'range' in that URL with the <sector>, <hex> and <range> you pass it.
-Returning and image of the hex's in the given <range> of <sector> <hex>
+Returning an image of the hex's in the given <range> of <sector> <hex>
 
 
 #### Examples:-
@@ -182,4 +182,22 @@ Returning and image of the hex's in the given <range> of <sector> <hex>
 ~world-jump-map reft 0313 4
 
 #### Alias: ~world-jump-map, ~wjm
+
+### ~World-Sheet
+#### Parameters <sector> <hex>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/hex/sheet](https://travellermap.com/data/sector/hex/sheet)
+
+It will replace 'sector'and 'hex' in that URL with the <sector> and <hex> you pass it.
+Returning a sheet for the world.
+
+
+#### Examples:-
+~world-sheet spin 1910
+~world-sheet core 2118
+~world-sheet reft 0313
+
+#### Alias: ~world-sheet 
+
 ## RPG Related
