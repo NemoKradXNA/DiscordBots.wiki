@@ -58,9 +58,25 @@ Returning world details for each of the worlds in that sector.
 The details are world name, hex, UWP, Remarks, Ix, Ex, Cx, N, B, Z, PGB, W, A, Stellar.
 
 #### Examples:-
-~sector spin regina
-~sector core core
-~sector reft usher
+~subsector spin regina
+~subsector core core
+~subsector reft usher
+
+#### Alias: ~subsector
+
+### ~Sector-Map
+#### Parameters <sector>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/image](https://travellermap.com/data/sector/image)
+
+It will replace 'sector' in that URL with the <sector> you pass it. 
+Returning an image of that sector.
+
+#### Examples:-
+~sector-map spin
+~sector-map core
+~sector-map reft
 
 #### Alias: ~subsector
 
