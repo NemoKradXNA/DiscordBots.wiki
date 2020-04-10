@@ -134,7 +134,7 @@ This command will use the following travellermap.com API
 
 [https://travellermap.com/data/sector/hex](https://travellermap.com/data/sector/hex)
 
-It will replace 'sector' and 'hex' in that URL with the <sector> you pass it.
+It will replace 'sector' and 'hex' in that URL with the <sector> and <hex> you pass it.
 Returning minimal world data: Sector - Hex, Name, UWP - Zone
 
 If you pass 'true' for <verbose> then you will get all the world data.
@@ -145,7 +145,24 @@ If you pass 'true' for <verbose> then you will get all the world data.
 ~world-hex core 2118
 ~world-hex reft 0313
 
-#### Alias: ~sector-booklet
+#### Alias: ~world-hex
+
+### ~World-Jump
+#### Parameters <sector> <hex> <range> (optional)<verbose>
+This command will use the following travellermap.com API
+
+[https://travellermap.com/data/sector/hex/jump/range](https://travellermap.com/data/sector/hex/jump/range)
+
+It will replace 'sector', 'hex' and 'range' in that URL with the <sector>, <hex> and <range> you pass it.
+Returning minimal world data of worlds with the given <range>: Sector - Hex, Name, UWP - Zone
+
+If you pass 'true' for <verbose> then you will get all the world data.
 
 
+#### Examples:-
+~world-jump spin 1910 4
+~world-jump core 2118 4
+~world-jump reft 0313 4
+
+#### Alias: ~world-jump
 ## RPG Related
